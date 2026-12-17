@@ -1,0 +1,183 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: white;
+    color: #202020;
+    font-family: Georgia, serif;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h2 {
+    margin: 0 0 20px;
+    font-size: 48px;
+    font-weight: normal;
+    line-height: 1.1;
+}
+
+h3 {
+    margin: 15px 0;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.container {
+    width: 90%;
+    max-width: 1420px;
+    margin: 0 auto;
+}
+
+header,
+footer {
+    background-color: #6e8f91;
+    color: white;
+}
+
+.header-row {
+    pointer-events: none;
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo img {
+    width: 190px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.cart {
+    white-space: nowrap;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1.75fr;
+    align-items: center;
+    gap: 45px;
+    padding: 55px 0;
+}
+
+.hero h1 {
+    margin: 8px 0 20px;
+    font-size: 90px;
+    font-weight: normal;
+    line-height: 1;
+}
+
+.hero p,
+.book-feature p {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.hero img,
+.book-feature img {
+    width: 100%;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #a9d2d5;
+    color: #20373c;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.hero .button {
+    background-color: #6e8f91;
+    color: white;
+}
+
+.collection {
+    padding: 50px 0;
+    background-color: #f2f8f8;
+    text-align: center;
+}
+
+.collection p {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px 50px;
+    margin-top: 30px;
+    padding: 25px 35px;
+    background-color: white;
+}
+
+.book-card {
+    padding-bottom: 15px;
+}
+
+.book-card img {
+    width: 100%;
+}
+
+.price {
+    margin: 0 0 14px;
+    color: #2f5666;
+    font-family: Arial, sans-serif;
+}
+
+.price del {
+    margin-right: 8px;
+    color: #6e8f91;
+    font-size: 13px;
+}
+
+.book-feature {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    padding: 45px 0;
+}
+
+footer {
+    padding: 28px 0;
+}
+
+footer .logo img {
+    margin: 0 auto 25px;
+}
+
+.footer-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.footer-info h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.footer-info p {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
